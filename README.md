@@ -11,7 +11,7 @@ This repository is a 3-month step-by-step learning project for **ESP32 boards**,
 | Period | Focus | Topics |
 |--------|-------|--------|
 | Month 1 | Basics | LED blink, button input, simple sensors |
-| Month 2 | Connectivity | Wi-Fi, HTTP, MQTT, simple web server |
+| Month 2 | Connectivity | Wi-Fi, Bluetooth HTTP, MQTT, simple web server |
 | Month 3 | Advanced | OTA updates, FreeRTOS tasks, small IoT app |
 
 See [docs/roadmap.md](docs/roadmap.md) for detailed learning plan.
@@ -19,7 +19,7 @@ See [docs/roadmap.md](docs/roadmap.md) for detailed learning plan.
 ## 🧰 Development Environment
 - [PlatformIO](https://platformio.org/)
 - Arduino framework
-- ESP32 DevKitC board (or similar)
+- ESP32 DevKitC V4 32E module
 
 ## 📄 License
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
